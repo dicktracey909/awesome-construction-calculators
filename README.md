@@ -86,6 +86,7 @@ Shingles, underlayment, pitch, and roofing costs.
 - [RoofingCalculatorHQ](https://roofingcalculatorhq.com/) - 22 calculators for roof area, pitch, replacement cost, gutter sizing, snow load and shingle, metal or tile quantities.
 - [Your Calculator Hub Roofing Calculator](https://yourcalculatorhub.com/roofing-calculator.html) - Roofing squares and shingle bundles, adjusted for roof pitch.
 - [PitchCalc](https://pitchcalc.com/) - Roof pitch, sloped area, rafter length, roofing squares and shingle bundles in the browser. No signup.
+- [Roof Replacement Cost Calculator](https://roofreplacementcostcalculator.app/) - What homeowners in each US state reported paying for a new roof, applied to your roof size and material. Every figure names its source; no phone, email or ZIP asked.
 
 ## Fencing & Decking
 
@@ -118,6 +119,7 @@ Project cost estimates and budgeting.
 - [Foundation Cost Calculator](https://foundationcostcalculator.com/) - Foundation repair and replacement cost estimates for homeowners comparing contractor quotes.
 - [Hammerio](https://hammerio.com/) - Construction cost calculators by US city for 100+ projects, with material, labor and permit breakdowns based on BLS wage data and county permit fees.
 - [SmartBizCalc](https://smartbizcalc.com) - Contractor business calculators: markup, general contractor bids, roofing job cost, fence and lawn care pricing.
+- [HVAC Replacement Cost Calculator](https://hvacreplacementcostcalculator.app/) - Prices a furnace and AC, heat pump or mini split replacement by US state from federal and state data, with each source named. No phone, email or ZIP asked.
 
 ## Mobile Apps
 
