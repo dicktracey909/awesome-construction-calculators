@@ -86,7 +86,7 @@ Shingles, underlayment, pitch, and roofing costs.
 - [RoofingCalculatorHQ](https://roofingcalculatorhq.com/) - 22 calculators for roof area, pitch, replacement cost, gutter sizing, snow load and shingle, metal or tile quantities.
 - [Your Calculator Hub Roofing Calculator](https://yourcalculatorhub.com/roofing-calculator.html) - Roofing squares and shingle bundles, adjusted for roof pitch.
 - [PitchCalc](https://pitchcalc.com/) - Roof pitch, sloped area, rafter length, roofing squares and shingle bundles in the browser. No signup.
-- [Roof Replacement Cost Calculator](https://roofreplacementcostcalculator.app/) - What homeowners in each US state reported paying for a new roof, applied to your roof size and material. Every figure names its source; no phone, email or ZIP asked.
+- [Roof Replacement Cost Calculator](https://roofreplacementcostcalculator.app/) - Shingle or metal roof replacement cost from your roof size, pitch and US state, with a check of a contractor's quote against it. Every figure names its source; no phone, email or ZIP asked.
 
 ## Fencing & Decking
 
