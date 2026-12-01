@@ -80,13 +80,13 @@ Tile, hardwood, and other flooring materials.
 
 Shingles, underlayment, pitch, and roofing costs.
 
+- [Roof Replacement Cost Calculator](https://roofreplacementcostcalculator.app/) - Shingle or metal roof replacement cost from your roof size, pitch and US state, with a check of a contractor's quote against it. Every figure names its source; no phone, email or ZIP asked.
 - [HowMuchStuff Roofing Calculator](https://howmuchstuff.com/roofing-calculator) - Roofing squares, shingle bundles, underlayment, drip edge and cost for different pitches and materials.
 - [GAF Roof Cost Calculator](https://www.gaf.com/en-us/plan-design/homeowner-education/roof-cost/calculator) - Eight questions give an estimated cost for a GAF Timberline HDZ shingle roof.
 - [Owens Corning Roof Ventilation Calculator](https://www.owenscorning.com/en-us/roofing/components/vent-calculator) - Works out how much attic intake and exhaust ventilation a roof needs.
 - [RoofingCalculatorHQ](https://roofingcalculatorhq.com/) - 22 calculators for roof area, pitch, replacement cost, gutter sizing, snow load and shingle, metal or tile quantities.
 - [Your Calculator Hub Roofing Calculator](https://yourcalculatorhub.com/roofing-calculator.html) - Roofing squares and shingle bundles, adjusted for roof pitch.
 - [PitchCalc](https://pitchcalc.com/) - Roof pitch, sloped area, rafter length, roofing squares and shingle bundles in the browser. No signup.
-- [Roof Replacement Cost Calculator](https://roofreplacementcostcalculator.app/) - Shingle or metal roof replacement cost from your roof size, pitch and US state, with a check of a contractor's quote against it. Every figure names its source; no phone, email or ZIP asked.
 
 ## Fencing & Decking
 
@@ -113,13 +113,13 @@ Stairs and other construction planning tools.
 
 Project cost estimates and budgeting.
 
+- [HVAC Replacement Cost Calculator](https://hvacreplacementcostcalculator.app/) - Prices a furnace and AC, heat pump or mini split replacement by US state from federal and state data, with each source named. No phone, email or ZIP asked.
 - [HomeAdvisor Cost Guides](https://www.homeadvisor.com/cost/) - National average costs for home improvement projects.
 - [Fixr Cost Guides](https://www.fixr.com/costs) - Cost breakdowns for renovation and construction projects.
 - [RSMeans Online](https://www.rsmeansonline.com) - Professional construction cost data (paid).
 - [Foundation Cost Calculator](https://foundationcostcalculator.com/) - Foundation repair and replacement cost estimates for homeowners comparing contractor quotes.
 - [Hammerio](https://hammerio.com/) - Construction cost calculators by US city for 100+ projects, with material, labor and permit breakdowns based on BLS wage data and county permit fees.
 - [SmartBizCalc](https://smartbizcalc.com) - Contractor business calculators: markup, general contractor bids, roofing job cost, fence and lawn care pricing.
-- [HVAC Replacement Cost Calculator](https://hvacreplacementcostcalculator.app/) - Prices a furnace and AC, heat pump or mini split replacement by US state from federal and state data, with each source named. No phone, email or ZIP asked.
 
 ## Mobile Apps
 
