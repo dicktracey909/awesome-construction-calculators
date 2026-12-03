@@ -33,6 +33,7 @@ Calculator suites covering many project types.
 - [EstimatorSuite](https://estimatorsuite.com/calculators/) - 50 construction and home improvement calculators covering concrete, roofing, HVAC, drywall, decking, fencing and landscaping, with material quantities and cost estimates.
 - [VibeCalc](https://vibecalc.app) - Jobsite calculators for concrete, framing, rafters, stairs, roof pitch, deck boards and drywall, in metric or imperial, with a free Android app that works offline. No ads, no signup.
 - [YardCalc](https://getyardcalc.com/) - 60+ construction and landscaping material calculators: concrete, mulch, gravel, sand, topsoil, asphalt, brick, pavers, drywall, tile, roofing and excavation.
+- [Billsmith Calculators](https://billsmith.app/calculators/) - 48 free calculators for contractors and trades: concrete, gravel, mulch, paint, roofing, decking, stairs and BTU sizing, plus markup, margin, day rate and sales tax, with a free estimate and invoice maker on the same site. No signup.
 
 ## Concrete & Masonry
 
