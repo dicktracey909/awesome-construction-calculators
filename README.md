@@ -34,6 +34,7 @@ Calculator suites covering many project types.
 - [VibeCalc](https://vibecalc.app) - Jobsite calculators for concrete, framing, rafters, stairs, roof pitch, deck boards and drywall, in metric or imperial, with a free Android app that works offline. No ads, no signup.
 - [YardCalc](https://getyardcalc.com/) - 60+ construction and landscaping material calculators: concrete, mulch, gravel, sand, topsoil, asphalt, brick, pavers, drywall, tile, roofing and excavation.
 - [BuildingsMath](https://buildingsmath.com) - 79 free building-material calculators covering concrete, mulch, roofing, paint, flooring and rebar, each with worked examples. Free, no signup.
+- [Craft Quantities](https://craftquantities.com/) - 1,257 construction material calculators and whole-job takeoffs, each showing its formula and cited standard, in imperial or metric. No signup.
 
 ## Concrete & Masonry
 
