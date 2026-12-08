@@ -31,15 +31,16 @@ Calculator suites covering many project types.
 - [Blueprint Calc](https://blueprintcalc.com) - 12 home improvement calculators that output a full materials shopping list with quantities: paint, concrete, drywall, deck, mulch, tile, gravel, stone, roofing, asphalt sealer and HVAC sizing.
 - [SizeTheJob](https://sizethejob.com) - 19 construction material calculators (gravel, concrete, decking, pavers, block, soil) that show the formula and the material density used on every page.
 - [EstimatorSuite](https://estimatorsuite.com/calculators/) - 50 construction and home improvement calculators covering concrete, roofing, HVAC, drywall, decking, fencing and landscaping, with material quantities and cost estimates.
-- [VibeCalc](https://vibecalc.app) - Jobsite calculators for concrete, framing, rafters, stairs, roof pitch, deck boards and drywall, in metric or imperial, with a free Android app that works offline. No ads, no signup.
+- [VibeCalc](https://vibecalc.app) - Jobsite calculators for concrete, framing, rafters, stairs, roof pitch, deck boards and drywall, in No wrap - metric or imperial, with a free Android app that works offline. No ads, no signup.
 - [YardCalc](https://getyardcalc.com/) - 60+ construction and landscaping material calculators: concrete, mulch, gravel, sand, topsoil, asphalt, brick, pavers, drywall, tile, roofing and excavation.
 - [BuildingsMath](https://buildingsmath.com) - 79 free building-material calculators covering concrete, mulch, roofing, paint, flooring and rebar, each with worked examples. Free, no signup.
 - [Craft Quantities](https://craftquantities.com/) - 1,257 construction material calculators and whole-job takeoffs, each showing its formula and cited standard, in imperial or metric. No signup.
+- [The Yield Grid](https://theyieldgrid.com) - 485 free calculators for construction, landscaping, gardening, farming and DIY — concrete, mulch, roofing, fencing and more, each with worked examples and cited standards. No signup.
 
 ## Concrete & Masonry
 
 Volumes, bag counts, and costs for concrete and masonry projects.
-
+ 
 - [HowMuchStuff Concrete Calculator](https://howmuchstuff.com/concrete-calculator) - Cubic yards, bags, weight and cost for slabs, footings and columns. Supports multiple shapes.
 - [HowMuchStuff Brick Calculator](https://howmuchstuff.com/brick-calculator) - Brick quantities for walls, patios and columns with mortar estimates.
 - [Quikrete Calculator](https://www.quikrete.com/calculator/main.asp) - Quikrete's calculator for its concrete mix products.
