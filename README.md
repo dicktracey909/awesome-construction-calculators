@@ -40,7 +40,7 @@ Calculator suites covering many project types.
 ## Concrete & Masonry
 
 Volumes, bag counts, and costs for concrete and masonry projects.
- 
+
 - [HowMuchStuff Concrete Calculator](https://howmuchstuff.com/concrete-calculator) - Cubic yards, bags, weight and cost for slabs, footings and columns. Supports multiple shapes.
 - [HowMuchStuff Brick Calculator](https://howmuchstuff.com/brick-calculator) - Brick quantities for walls, patios and columns with mortar estimates.
 - [Quikrete Calculator](https://www.quikrete.com/calculator/main.asp) - Quikrete's calculator for its concrete mix products.
