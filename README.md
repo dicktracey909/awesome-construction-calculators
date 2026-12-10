@@ -47,6 +47,7 @@ Volumes, bag counts, and costs for concrete and masonry projects.
 - [Concrete Estimator Hub](https://concreteestimatorhub.com/) - Concrete calculators for slab volume, bag counts, material cost and ready-mix vs bagged concrete.
 - [Concrete Calculator Max](https://www.concretecalculatormax.com/) - 26 concrete, gravel and masonry calculators covering slabs, footings, columns, beams, walls, stairs and gravel driveways.
 - [CalculationHub Concrete Calculator](https://calculationhub.org/) - Concrete for slabs, footings, walls, post holes, circular slabs, curbs and gutters, and stairs, in cubic yards, cubic meters and 40/60/80 lb bags.
+- [TrustTheCalcs](https://trustthecalcs.com) - Concrete block count, block and grout fill, mortar, retaining-wall block and block-wall cost, with every figure cited to its source (ASTM, CMHA, IRC/IBC). No signup, no tracking.
 
 ## Landscaping & Outdoor
 
