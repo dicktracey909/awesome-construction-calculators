@@ -83,6 +83,7 @@ Shingles, underlayment, pitch, and roofing costs.
 - [GAF Roof Cost Calculator](https://www.gaf.com/en-us/plan-design/homeowner-education/roof-cost/calculator) - Eight questions give an estimated cost for a GAF Timberline HDZ shingle roof.
 - [Owens Corning Roof Ventilation Calculator](https://www.owenscorning.com/en-us/roofing/components/vent-calculator) - Works out how much attic intake and exhaust ventilation a roof needs.
 - [PitchCalc](https://pitchcalc.com/) - Roof pitch, sloped area, rafter length, roofing squares and shingle bundles in the browser. No signup.
+- [RoofEstimateCalc](https://roofestimatecalc.com/) - 20 free browser-local US roofing calculators (squares, pitch, shingle bundles, metal panels, tile, rafters, ASCE 7-22 load, SMACNA gutters) with SVG blueprints and PDF BOM quotes. No signup.
 
 ## Fencing & Decking
 
