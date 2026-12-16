@@ -36,6 +36,8 @@ Calculator suites covering many project types.
 - [BuildingsMath](https://buildingsmath.com) - 79 free building-material calculators covering concrete, mulch, roofing, paint, flooring and rebar, each with worked examples. Free, no signup.
 - [Craft Quantities](https://craftquantities.com/) - 1,257 construction material calculators and whole-job takeoffs, each showing its formula and cited standard, in imperial or metric. No signup.
 
+- [EGTool](https://egtool.net/) - Free calculators including concrete volume and materials, sod, deck lumber, sand, stone, and bitumen quantities for home and landscaping projects.
+
 ## Concrete & Masonry
 
 Volumes, bag counts, and costs for concrete and masonry projects.
