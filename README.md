@@ -113,6 +113,7 @@ Project cost estimates and budgeting.
 - [RSMeans Online](https://www.rsmeansonline.com) - Professional construction cost data (paid).
 - [Foundation Cost Calculator](https://foundationcostcalculator.com/) - Foundation repair and replacement cost estimates for homeowners comparing contractor quotes.
 - [Hammerio](https://hammerio.com/) - Construction cost calculators by US city for 100+ projects, with material, labor and permit breakdowns based on BLS wage data and county permit fees.
+- [Dooza Free PDF Takeoff Tool](https://www.dooza.ai/free-takeoff-tool) - Browser-based PDF blueprint takeoff tool for measuring area, linear length, and item counts with scale calibration and Excel/CSV export. Free, no signup.
 
 ## Mobile Apps
 
