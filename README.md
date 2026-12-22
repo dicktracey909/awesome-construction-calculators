@@ -120,6 +120,7 @@ Construction calculators for on-site use.
 
 - [Construction Master Pro](https://apps.apple.com/us/app/construction-master-pro-calc/id370406446) - Calculated Industries' construction math calculator for feet-inch-fraction work. Also on [Android](https://play.google.com/store/apps/details?id=com.hydrix.laurene).
 - [Twindo](https://apps.apple.com/us/app/twindo-lidar-scan-to-cad-bim/id1169235377) - Scan a room with an iPhone or iPad LiDAR sensor and get a measured floor plan (formerly Canvas).
+- [Inclinometer: Slope %](https://play.google.com/store/apps/details?id=com.play3rs.protractor) - Android slope meter that reads a ramp, drain, deck or roof in degrees, percent grade, rise over 12 and 1:n ratio, so a 1:12 ramp shows 8.3 % and 4.8°. Works offline, free with ads.
 
 ## Reference Guides
 
