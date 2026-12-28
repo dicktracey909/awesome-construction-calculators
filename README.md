@@ -66,6 +66,7 @@ Paint quantities and drywall materials.
 - [HowMuchStuff Drywall Calculator](https://howmuchstuff.com/drywall-calculator) - Sheet count, joint compound, tape and screw estimates for drywall projects.
 - [Benjamin Moore Paint Calculator](https://www.benjaminmoore.com/en-us/paint-calculator) - Paint quantity calculator from Benjamin Moore.
 - [Sherwin-Williams Paint Calculator](https://www.sherwin-williams.com/homeowners/color/color-tools/paint-calculator) - Estimate how much paint a room needs.
+- [HomeCostCalcPro Paint Calculator](https://homecostcalcpro.com/paint-calculator.html) - Free paint quantity and cost estimator from room dimensions, coats and coverage, part of 24 free home calculators.
 
 ## Flooring & Tile
 
