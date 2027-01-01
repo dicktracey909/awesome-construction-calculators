@@ -149,4 +149,3 @@ Forums and communities for construction and home improvement.
 ## Contributing
 
 Contributions welcome. Read the [contribution guidelines](contributing.md) first.
-[SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, asphalt, roofing, lumber, drywall, electrical and landscaping materials and costs, with formulas and worked examples.  [SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, roofing, lumber, drywall, electrical and landscaping materials and costs. 
