@@ -35,6 +35,7 @@ Calculator suites covering many project types.
 - [YardCalc](https://getyardcalc.com/) - 60+ construction and landscaping material calculators: concrete, mulch, gravel, sand, topsoil, asphalt, brick, pavers, drywall, tile, roofing and excavation.
 - [BuildingsMath](https://buildingsmath.com) - 79 free building-material calculators covering concrete, mulch, roofing, paint, flooring and rebar, each with worked examples. Free, no signup.
 - [Craft Quantities](https://craftquantities.com/) - 1,257 construction material calculators and whole-job takeoffs, each showing its formula and cited standard, in imperial or metric. No signup.
+- [SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, roofing, lumber, drywall, electrical and landscaping materials and costs. No signup.
 
 ## Concrete & Masonry
 
@@ -148,3 +149,4 @@ Forums and communities for construction and home improvement.
 ## Contributing
 
 Contributions welcome. Read the [contribution guidelines](contributing.md) first.
+[SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, asphalt, roofing, lumber, drywall, electrical and landscaping materials and costs, with formulas and worked examples.  [SpanSizer](https://www.spansizer.com/) - 74 free construction calculators for concrete, roofing, lumber, drywall, electrical and landscaping materials and costs. 
