@@ -104,6 +104,7 @@ Insulation requirements and energy use.
 Stairs and other construction planning tools.
 
 - [HowMuchStuff Stair Calculator](https://howmuchstuff.com/stair-calculator) - Rise, run, stringer dimensions and angle, checked against IRC stair rules.
+- [PanelCutList](https://panelcutlist.com/) - Free browser-local 2D plywood cut list optimizer (4x8, 5x5 Baltic birch, 1220x2440 mm) with kerf, grain lock, numbered rip/crosscut order, and a companion [board foot calculator](https://panelcutlist.com/board-foot-calculator). No signup, no uploads.
 
 ## Cost Estimating
 
